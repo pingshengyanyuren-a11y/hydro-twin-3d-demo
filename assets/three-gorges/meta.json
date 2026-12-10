@@ -1,0 +1,20 @@
+{
+  "name": "长江三峡水利枢纽（上下游各10公里真实流域）",
+  "centerLat": 30.8231,
+  "centerLon": 111.0036,
+  "spanMeters": 20000,
+  "demGridSize": 512,
+  "cellSize": 39.0625,
+  "minElevation": 11.46,
+  "maxElevation": 1380.82,
+  "boundsGeo": {
+    "west": 110.898993,
+    "east": 111.108207,
+    "south": 30.733226,
+    "north": 30.912889
+  },
+  "files": {
+    "dem": "/assets/three-gorges/dem_20km_512.bin",
+    "satellite": "/assets/three-gorges/sat_20km_4k.jpg"
+  }
+}

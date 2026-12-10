@@ -1,0 +1,99 @@
+{
+  "version": "3.0.0-three-gorges-and-mapmost-ultra",
+  "dracoDecoderPath": "./assets/draco/",
+  "hdri": {
+    "sunny": "./assets/env/sunny_sky_2k.hdr"
+  },
+  "models": {
+    "dam_crane": {
+      "url": "./assets/models/dam_crane.glb",
+      "rotationY": 1.5708,
+      "scaleMultiplier": 1.45
+    },
+    "cruise_ship": {
+      "url": "./assets/models/cruise_ship.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.0
+    },
+    "cargo_vessel": {
+      "url": "./assets/models/cargo_vessel.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.0
+    },
+    "port_gantry_crane": {
+      "url": "./assets/models/port_gantry_crane.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.0
+    },
+    "turbine_assembly": {
+      "url": "./assets/models/turbine_assembly.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.0
+    },
+    "substation_transformer": {
+      "url": "./assets/models/substation_transformer.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.0
+    },
+    "dam_powerhouse": {
+      "url": "./assets/models/dam_powerhouse.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.0
+    },
+    "indoor_pump_tank": {
+      "url": "./assets/models/indoor_pump_tank.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.0
+    },
+    "urban_building_modern": {
+      "url": "./assets/models/urban_building_modern.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.0
+    },
+    "urban_building_brick": {
+      "url": "./assets/models/urban_building_brick.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.0
+    },
+    "patrol_robot": {
+      "url": "./assets/models/patrol_robot.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.0
+    },
+    "mapmost_oriental_gate": {
+      "url": "./assets/models/mapmost_oriental_gate.glb",
+      "rotationY": 1.5708,
+      "scaleMultiplier": 2.15
+    },
+    "mapmost_supertall_tower": {
+      "url": "./assets/models/mapmost_supertall_tower.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 4.1
+    },
+    "mapmost_curved_cbd": {
+      "url": "./assets/models/mapmost_curved_cbd.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 2.15
+    },
+    "mapmost_art_center": {
+      "url": "./assets/models/mapmost_art_center.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.3
+    },
+    "mapmost_ferris_wheel": {
+      "url": "./assets/models/mapmost_ferris_wheel.glb",
+      "rotationY": 1.5708,
+      "scaleMultiplier": 1.85
+    },
+    "mapmost_smart_sluice": {
+      "url": "./assets/models/mapmost_smart_sluice.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.25
+    },
+    "mapmost_yacht": {
+      "url": "./assets/models/mapmost_yacht.glb",
+      "rotationY": 0.0,
+      "scaleMultiplier": 1.25
+    }
+  }
+}
